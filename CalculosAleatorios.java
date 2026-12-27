@@ -5,9 +5,9 @@ public class CalculosAleatorios{
   Random rm = new Random();
   String texto = ""; 
   int orden, nivel;
-  Program program; 
+  InterfazPrograma program; 
   
-  public CalculosAleatorios(Program program){
+  public CalculosAleatorios(InterfazPrograma program){
     this.program = program; 
   }
 
@@ -19,7 +19,7 @@ public class CalculosAleatorios{
     String nivelDif = String.valueOf(program.dificultad.getSelectedItem());
 
     if(nivelDif.equals("Nivel 1")){
-      a = rm.nextInt(10); 
+      a = rm.nextInt(9); 
       b = rm.nextInt(50); 
     }else if(nivelDif.equals("Nivel 2")){
       a = rm.nextInt(50); 
